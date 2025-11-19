@@ -1,18 +1,21 @@
 <!DOCTYPE html>
-
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <link
       href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap"
       rel="stylesheet"
     />
-    <title>Notificación de nueva vacante</title>
+
+    <title>Presentación</title>
+
     <style>
       body {
         font-family: "Lato", Arial, sans-serif;
         font-size: 14px;
-        line-height: 1.5;
+        line-height: 1.2;
         color: #4a4a4a;
         background-color: #f4f4f4;
         margin: 0;
@@ -20,19 +23,47 @@
         -webkit-text-size-adjust: 100%;
         -ms-text-size-adjust: 100%;
       }
+
+      table {
+        border-spacing: 0;
+        border-collapse: collapse;
+        margin: 0;
+        padding: 0;
+      }
+
+      td {
+        padding: 0;
+      }
+
+      .wrapper {
+        width: 100%;
+        background-color: #f4f4f4;
+        padding: 0;
+      }
+
+      .content-box {
+        width: 600px;
+        max-width: 100%;
+        background: #ffffff;
+        border-radius: 8px;
+        margin: 0 auto;
+        border: 1px solid #dddddd;
+        overflow: hidden;
+      }
+
       .slide-image {
         display: block;
         border: 0;
+        width: 100% !important;
         max-width: 100%;
         height: auto;
-        margin: 0 auto 20px auto;
-        border-radius: 5px;
+        margin: 0;
+        padding: 0;
       }
     </style>
   </head>
 
   <body style="margin: 0; padding: 0; background-color: #f4f4f4">
-    <!-- Contenedor externo (para centrado en clientes de escritorio) -->
     <table
       align="center"
       border="0"
@@ -40,10 +71,24 @@
       cellspacing="0"
       width="100%"
       role="presentation"
-      style="background-color: #f4f4f4; border-collapse: collapse"
+      class="wrapper"
     >
       <tr>
-        <td align="center">{{IMAGES_HTML}}</td>
+        <td align="center">
+          <table
+            class="content-box"
+            role="presentation"
+            cellspacing="0"
+            cellpadding="0"
+            border="0"
+          >
+            <tr>
+              <td style="padding: 0; margin: 0; font-size: 0; line-height: 0">
+                {{IMAGES_HTML}}
+              </td>
+            </tr>
+          </table>
+        </td>
       </tr>
     </table>
   </body>
