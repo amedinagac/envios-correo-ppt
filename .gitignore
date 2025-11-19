@@ -1,0 +1,41 @@
+# --- Dependencias e Instalaciones ---
+# Ignora la carpeta principal de dependencias instaladas
+/node_modules
+
+# --- Archivos de Entorno y Secretos ---
+# Variables de entorno (deben ser mantenidas localmente, no subidas)
+.env
+.env.*.local
+
+# Archivos de caché de dependencias (a veces generados por npm/yarn)
+npm-debug.log*
+yarn-error.log*
+
+# --- Logs del Servidor ---
+# Archivos de registro generados durante la ejecución de la aplicación
+*.log
+logs/
+/tmp
+
+# --- Archivos de Compilación / Transpilación (Si usas TypeScript/Babel) ---
+# Carpeta de salida común para compilación
+/dist
+/build
+
+# Archivos de mapeo fuente (source maps)
+*.map
+
+# --- Archivos de IDE / Editor ---
+# Configuración de Visual Studio Code
+.vscode/
+
+# Historial local de archivos de VS Code (Extensión 'Local History')
+.history/
+
+# Archivos de macOS
+.DS_Store
+
+# --- Archivos específicos de Node.js (Herramientas de Desarrollo) ---
+# Archivos generados por node-gyp (usados por paquetes nativos)
+build/
+.npm/
